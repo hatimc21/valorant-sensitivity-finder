@@ -1,0 +1,14 @@
+# Python build artifacts
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE specific
+.idea/
+.vscode/

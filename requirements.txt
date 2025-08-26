@@ -1,0 +1,5 @@
+screeninfo
+pygame
+customtkinter
+pyinstaller
+Pillow
